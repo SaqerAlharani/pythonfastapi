@@ -2,6 +2,7 @@ fastapi
 uvicorn
 opencv-python
 numpy
-face_recognition
 pydantic
 python-multipart
+dlib-bin
+face_recognition --no-deps
