@@ -5,4 +5,4 @@ numpy
 pydantic
 python-multipart
 dlib-bin
-face_recognition --no-deps
+face_recognition
