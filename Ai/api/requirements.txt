@@ -1,7 +1,9 @@
 fastapi
 uvicorn
 numpy
+opencv-python-headless
 face_recognition
 pydantic
 python-multipart
+
 
